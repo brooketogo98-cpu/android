@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">AutoJob</string>
+    
+    <!-- Authentication -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="name">Name</string>
+    <string name="phone">Phone</string>
+    <string name="login_success">Login successful</string>
+    <string name="register_success">Registration successful</string>
+    <string name="invalid_credentials">Invalid credentials</string>
+    <string name="email_required">Email is required</string>
+    <string name="password_required">Password is required</string>
+    <string name="password_min_length">Password must be at least 6 characters</string>
+    <string name="password_mismatch">Passwords do not match</string>
+    
+    <!-- Home Screen -->
+    <string name="home">Home</string>
+    <string name="search_jobs">Search Jobs</string>
+    <string name="my_applications">My Applications</string>
+    <string name="profile">Profile</string>
+    <string name="resume">Resume</string>
+    <string name="subscribe">Subscribe</string>
+    
+    <!-- Job Search -->
+    <string name="search">Search</string>
+    <string name="keyword">Keyword</string>
+    <string name="location">Location</string>
+    <string name="remote">Remote</string>
+    <string name="full_time">Full Time</string>
+    <string name="part_time">Part Time</string>
+    <string name="contract">Contract</string>
+    <string name="internship">Internship</string>
+    <string name="entry_level">Entry Level</string>
+    <string name="mid_level">Mid Level</string>
+    <string name="senior_level">Senior Level</string>
+    <string name="lead_level">Lead Level</string>
+    <string name="no_jobs_found">No jobs found</string>
+    <string name="searching">Searching for jobs...</string>
+    
+    <!-- Resume -->
+    <string name="upload_resume">Upload Resume</string>
+    <string name="resume_uploaded">Resume uploaded successfully</string>
+    <string name="resume_activated">Resume activated</string>
+    <string name="resume_deleted">Resume deleted</string>
+    <string name="select_file">Select File</string>
+    <string name="pdf_docx_txt">PDF, DOCX, TXT files only</string>
+    
+    <!-- Payment -->
+    <string name="subscribe_now">Subscribe Now</string>
+    <string name="premium_plan">Premium Plan</string>
+    <string name="enterprise_plan">Enterprise Plan</string>
+    <string name="free_plan">Free Plan</string>
+    <string name="payment_success">Payment successful!</string>
+    <string name="payment_cancelled">Payment cancelled</string>
+    
+    <!-- Profile -->
+    <string name="my_profile">My Profile</string>
+    <string name="update_profile">Update Profile</string>
+    <string name="profile_updated">Profile updated successfully</string>
+    <string name="logout">Logout</string>
+    
+    <!-- Applications -->
+    <string name="no_applications">No applications yet</string>
+    <string name="apply">Apply</string>
+    <string name="applied">Applied</string>
+    <string name="interview">Interview</string>
+    <string name="offer">Offer</string>
+    <string name="rejected">Rejected</string>
+    
+    <!-- Errors -->
+    <string name="server_error">Server error</string>
+    <string name="network_error">Network error</string>
+    <string name="something_went_wrong">Something went wrong</string>
+</resources>

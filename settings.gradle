@@ -1,0 +1,2 @@
+rootProject.name = "AutoJob"
+include ':app'
